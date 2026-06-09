@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saad Khalid | Software Engineering Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- CONTACT MODAL -->
+
+    <div id="contactModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close-btn">&times;</span>
+
+            <h2>Contact Information</h2>
+
+            <div class="contact-info">
+
+                <p><strong>Name:</strong> Saad Khalid</p>
+
+                <p><strong>Email:</strong> saadkhalid4256@email.com</p>
+
+                <p><strong>Phone:</strong> +92 318 6142773 </p>
+
+                <p><strong>Country:</strong> Pakistan</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="clock-container">
+            <span id="clock">00:00:00</span>
+        </div>
+
+        <div class="title-container">
+
+            <h1>MY PORTFOLIO</h1>
+
+            <p>My Personal Website</p>
+
+        </div>
+
+        <div class="contact-container">
+
+            <button id="contactBtn">
+                Contact
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="profile-section">
+
+                <<img src="images/na.png.png"
+alt="Profile Picture"
+class="clickable-image">
+
+                <h2>Saad Khalid</h2>
+
+                <p>Software Engineering Student</p>
+
+            </div>
+
+
+            <nav>
+
+                <button class="nav-btn"
+                data-section="about">
+                <i class="fa-solid fa-user"></i>
+                About Me
+                </button>
+
+                <button class="nav-btn"
+                data-section="skills">
+                <i class="fa-solid fa-code"></i>
+                Skills
+                </button>
+
+                <button class="nav-btn"
+                data-section="projects">
+                <i class="fa-solid fa-diagram-project"></i>
+                Projects
+                </button>
+
+                <button class="nav-btn"
+                data-section="certificates">
+                <i class="fa-solid fa-certificate"></i>
+                Certificates
+                </button>
+
+                <button class="nav-btn"
+                data-section="github">
+                <i class="fa-brands fa-github"></i>
+                GitHub
+                </button>
+
+                <button class="nav-btn"
+                data-section="stackoverflow">
+                <i class="fa-brands fa-stack-overflow"></i>
+                Stack Overflow
+                </button>
+
+                <button class="nav-btn"
+                data-section="coursework">
+                <i class="fa-solid fa-book"></i>
+                Coursework
+                </button>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- CONTENT AREA -->
+
+        <section class="content-area">
+
+
+            <!-- ABOUT -->
+
+            <div id="about" class="content-section active">
+
+                <h2>About Me</h2>
+
+                <div class="about-card">
+
+                    <img src="images/na.png.png"
+alt="Profile"
+class="clickable-image">
+
+                    <div>
+
+                        <h3>Saad Khalid</h3>
+
+                        <p><strong>Age:</strong> 21</p>
+
+                        <p><strong>Nationality:</strong> Pakistani</p>
+                        <p><strong>Location:</strong> Sahiwal, Punjab, Pakistan</p>
+
+                        <p><strong>Degree:</strong> BS Software Engineering</p>
+
+                        <p><strong>University:</strong> Government College University Faisalabad</p>
+
+                        <p><strong>Semester:</strong> 6th Semester</p>
+
+                        <p>
+                              <p>
+I am a Software Engineering student currently in my 6th semester at Government College University Faisalabad. I enjoy web development, software design, problem solving and creating modern applications. I continuously learn new technologies and work on personal projects to strengthen my technical and professional skills.
+</p>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SKILLS -->
+
+           <div id="skills" class="content-section">
+
+    <h2>Skills</h2>
+
+    <div class="skills-layout">
+
+        <div class="skills-buttons">
+
+            <button class="skill-btn"
+            data-skill="html">
+            HTML
+            </button>
+
+            <button class="skill-btn"
+            data-skill="css">
+            CSS
+            </button>
+
+            <button class="skill-btn"
+            data-skill="javascript">
+            JavaScript
+            </button>
+
+            <button class="skill-btn"
+            data-skill="cpp">
+            C++
+            </button>
+
+        </div>
+
+        <div class="skill-details"
+        id="skillDetails">
+
+            <h3>HTML</h3>
+
+            <p>
+                Select a skill to view details.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+            <!-- PROJECTS -->
+
+            <div id="projects" class="content-section">
+
+                <h2>Projects</h2>
+
+                <div class="button-list">
+
+                    <button >University Management System</button>
+
+                    <button>Portfolio Website</button>
+
+                    
+
+                </div>
+
+            </div>
+
+
+            <!-- CERTIFICATES -->
+
+            <div id="certificates" class="content-section">
+
+                <h2>Certificates</h2>
+
+                <div class="button-list">
+
+                    <a href="https://www.life-global.org/certificate/c6260a30-e2e1-4a23-a249-8e463238fceb" target="_blank"><button>Customer Experience (CX) for Business Success</button></a>
+
+                    <a href="https://www.life-global.org/certificate/c52a0f12-003a-4b24-886e-c787428667b0" target="_blank"><button>Effective Leadership
+</button></a>
+
+                   <a href="https://www.life-global.org/certificate/958a1fff-8a5f-4ede-a88e-4a7aba222336" target="_blank"><button>Professional Networking for Career Growth</button></a> 
+                    <a href="https://www.life-global.org/certificate/910f0114-2348-47d0-bc89-a9d04eeb359c" target="_blank">
+    <button>AI for Beginners</button>
+</a>
+                   <a href="https://www.life-global.org/certificate/35097a18-268a-433f-950b-3d3e4d4b16c6" target="_blank"> <button>Agile Project Management</button></a>
+                   <a href="https://www.life-global.org/certificate/37c60ffe-c579-42d0-829d-e72cd0315d88" target="_blank"> <button>Resume Writing and Job Interviewing</button></a>
+                    <a href="https://www.life-global.org/certificate/01929500-f5b7-4c1c-8721-ea937ce985e5" target="_blank"><button>Business Email</button></a>
+                    <a href="https://www.life-global.org/certificate/910f0114-2348-47d0-bc89-a9d04eeb359c" target=""><button>AI for Business Professionals</button></a>
+                    
+
+                </div>
+
+            </div>
+
+
+            <!-- GITHUB -->
+
+            <div id="github" class="content-section">
+
+                <h2>GitHub</h2>
+
+                <div class="info-card">
+
+                
+
+                    <h3>GitHub Profile</h3>
+
+<p>Explore my repositories, projects and development work.</p>
+
+<a href="https://github.com/saadkhalid4256-ai" target="_blank">
+    <button>Visit GitHub</button>
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- STACK OVERFLOW -->
+
+            <div id="stackoverflow" class="content-section">
+
+                <h2>Stack Overflow</h2>
+
+                <div class="info-card">
+
+                    <h3>Stack Overflow Profile</h3>
+
+                    
+
+                    <p>View my programming questions and community activity.</p>
+
+<a href="https://stackoverflow.com/users/32806760/saad-khalid" target="_blank">
+    <button>Visit Stack Overflow</button>
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COURSEWORK -->
+
+            <div id="coursework" class="content-section">
+
+    <h2>Coursework</h2>
+
+    <div class="skills-layout">
+
+        <div class="skills-buttons">
+
+            <button class="course-btn" data-course="pf">
+                💻 Programming Fundamentals
+            </button>
+
+            <button class="course-btn" data-course="oop">
+                🧩 Object Oriented Programming
+            </button>
+
+            <button class="course-btn" data-course="ds">
+                📊 Data Structures
+            </button>
+
+            <button class="course-btn" data-course="db">
+                🗄️ Database Systems
+            </button>
+
+            <button class="course-btn" data-course="se">
+                ⚙️ Software Engineering
+            </button>
+
+            <button class="course-btn" data-course="os">
+                🖥️ Operating Systems
+            </button>
+
+            <button class="course-btn" data-course="cn">
+                🌐 Computer Networks
+            </button>
+
+            <button class="course-btn" data-course="we">
+                🎨 Web Engineering
+            </button>
+
+            <button class="course-btn" data-course="hrm">
+                👥 Human Resource Management
+            </button>
+
+            <button class="course-btn" data-course="re">
+                📋 Requirements Engineering
+            </button>
+
+        </div>
+
+        <div class="skill-details" id="courseDetails">
+
+            <h3>Coursework</h3>
+
+            <div id="coursework" class="content-section">
+
+    <h2>Coursework</h2>
+
+    <div class="skills-layout">
+
+        <div class="skills-buttons">
+
+            <button class="course-btn" data-course="pf">
+                💻 Programming Fundamentals
+            </button>
+
+            <button class="course-btn" data-course="oop">
+                🧩 Object Oriented Programming
+            </button>
+
+            <button class="course-btn" data-course="ds">
+                📊 Data Structures
+            </button>
+
+            <button class="course-btn" data-course="db">
+                🗄️ Database Systems
+            </button>
+
+            <button class="course-btn" data-course="se">
+                ⚙️ Software Engineering
+            </button>
+
+            <button class="course-btn" data-course="os">
+                🖥️ Operating Systems
+            </button>
+
+            <button class="course-btn" data-course="cn">
+                🌐 Computer Networks
+            </button>
+
+            <button class="course-btn" data-course="we">
+                🎨 Web Engineering
+            </button>
+
+            <button class="course-btn" data-course="hrm">
+                👥 Human Resource Management
+            </button>
+
+            <button class="course-btn" data-course="re">
+                📋 Requirements Engineering
+            </button>
+
+        </div>
+
+        <div class="skill-details" id="courseDetails">
+
+            <h3>Coursework</h3>
+
+           <div id="coursework" class="content-section">
+
+    <h2>Coursework</h2>
+
+    <div class="skills-layout">
+
+        <div class="skills-buttons">
+
+            <button class="course-btn" data-course="pf">
+                💻 Programming Fundamentals
+            </button>
+
+            <button class="course-btn" data-course="oop">
+                🧩 Object Oriented Programming
+            </button>
+
+            <button class="course-btn" data-course="ds">
+                📊 Data Structures
+            </button>
+
+            <button class="course-btn" data-course="db">
+                🗄️ Database Systems
+            </button>
+
+            <button class="course-btn" data-course="se">
+                ⚙️ Software Engineering
+            </button>
+
+            <button class="course-btn" data-course="os">
+                🖥️ Operating Systems
+            </button>
+
+            <button class="course-btn" data-course="cn">
+                🌐 Computer Networks
+            </button>
+
+            <button class="course-btn" data-course="we">
+                🎨 Web Engineering
+            </button>
+
+            <button class="course-btn" data-course="hrm">
+                👥 Human Resource Management
+            </button>
+
+            <button class="course-btn" data-course="re">
+                📋 Requirements Engineering
+            </button>
+
+        </div>
+
+        <div class="skill-details" id="courseDetails">
+
+            <h3>Coursework</h3>
+
+           <div id="coursework" class="content-section">
+
+    <h2>Coursework</h2>
+
+    <div class="skills-layout">
+
+        <div class="skills-buttons">
+
+            <button class="course-btn" data-course="pf">
+                💻 Programming Fundamentals
+            </button>
+
+            <button class="course-btn" data-course="oop">
+                🧩 Object Oriented Programming
+            </button>
+
+            <button class="course-btn" data-course="ds">
+                📊 Data Structures
+            </button>
+
+            <button class="course-btn" data-course="db">
+                🗄️ Database Systems
+            </button>
+
+            <button class="course-btn" data-course="se">
+                ⚙️ Software Engineering
+            </button>
+
+            <button class="course-btn" data-course="os">
+                🖥️ Operating Systems
+            </button>
+
+            <button class="course-btn" data-course="cn">
+                🌐 Computer Networks
+            </button>
+
+            <button class="course-btn" data-course="we">
+                🎨 Web Engineering
+            </button>
+
+            <button class="course-btn" data-course="hrm">
+                👥 Human Resource Management
+            </button>
+
+            <button class="course-btn" data-course="re">
+                📋 Requirements Engineering
+            </button>
+
+        </div>
+
+        <div class="skill-details" id="courseDetails">
+
+            <h3>Coursework</h3>
+
+<div id="coursework" class="content-section">
+
+    <h2>Coursework</h2>
+
+    <div class="skills-layout">
+
+        <div class="skills-buttons">
+
+            <button class="course-btn" data-course="pf">
+                💻 Programming Fundamentals
+            </button>
+
+            <button class="course-btn" data-course="oop">
+                🧩 Object Oriented Programming
+            </button>
+
+            <button class="course-btn" data-course="ds">
+                📊 Data Structures
+            </button>
+
+            <button class="course-btn" data-course="db">
+                🗄️ Database Systems
+            </button>
+
+            <button class="course-btn" data-course="se">
+                ⚙️ Software Engineering
+            </button>
+
+            <button class="course-btn" data-course="os">
+                🖥️ Operating Systems
+            </button>
+
+            <button class="course-btn" data-course="cn">
+                🌐 Computer Networks
+            </button>
+
+            <button class="course-btn" data-course="we">
+                🎨 Web Engineering
+            </button>
+
+            <button class="course-btn" data-course="hrm">
+                👥 Human Resource Management
+            </button>
+
+            <button class="course-btn" data-course="re">
+                📋 Requirements Engineering
+            </button>
+
+        </div>
+
+        <div class="skill-details" id="courseDetails">
+
+            <h3>Coursework</h3>
+
+            <p>
+                Select a course to view details.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+        </section>
+
+    </main>
+<div id="imageModal" class="image-modal">
+
+    <span class="image-close">&times;</span>
+
+    <img id="expandedImage"
+    class="expanded-image">
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
